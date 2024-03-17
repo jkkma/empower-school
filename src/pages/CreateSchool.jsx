@@ -148,7 +148,7 @@ export default function CreateSchool() {
       const docRef = await addDoc(collection(db, "escuelas"), formDataCopy);
       setLoading(false);
       toast.success("Escuela registrada con exito");
-      navigate(`/escuela/${docRef.id}`);
+      navigate(`/edit-school/${docRef.id}`);
     } catch (error) {
       setLoading(false);
       console.error(error);
